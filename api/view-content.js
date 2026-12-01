@@ -1,6 +1,6 @@
 import { isIP } from 'node:net';
 
-const PIXEL_ID = '1648222293456055';
+const PIXEL_ID = '29783204001304158';
 const GRAPH_VERSION = 'v25.0';
 
 function header(request, name) {
